@@ -17,6 +17,7 @@ The Gestalt Principles are essential in UI design.  They help users better under
 
 Sources:
 http://emeeks.github.io/gestaltdataviz/section1.html
+https://tubikstudio.com/gestalt-theory-for-ux-design-principle-of-proximity/
 
 
 Some of these unintentional graphical signals are already present in this simple figure: the implied columns and rows seeming to indicate 8 or 5 other groups; The color red, because of its hue, implies activation, while the subdued gray implies deactivation; The memory of all circles being initially gray with only half transitioning to red reinforces this activation signal.
