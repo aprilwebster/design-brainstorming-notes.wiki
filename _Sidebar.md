@@ -1,4 +1,8 @@
-## Information Visualization Research
+## Info Viz Research
+
+### Journals
+
+### Conferences
 
 ### Researchers
 + [Tamara Munzner](./Tamara_Munzner)
