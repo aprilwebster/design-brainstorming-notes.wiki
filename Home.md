@@ -1,1 +1,1 @@
-Welcome to the design-brainstorming-notes wiki!
+https://blog.datawrapper.de/bookclub-cairomunzner/ - check this out for reading group
