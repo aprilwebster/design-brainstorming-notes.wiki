@@ -1,7 +1,11 @@
 ## Best Practices
 + [Standard Visuals](./Standard_Visuals)
-+ [What to Use](./Good_Visuals)
-+ [Visuals to AVOID](./Visuals_to_Avoid)
++ [Good Visuals](./Good_Visuals)
+   + Scatterplot
+   + Small Multiples (Munzner, UBC)
++ [Less Good Visuals](./Visuals_to_Avoid)
+   + Parallel Coordinate Charts (Kay & Heer, UW)
+   + 
 + [Gestalt Laws of Grouping](./Gestalt_Principles)
 
 ## Info Viz Research
