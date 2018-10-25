@@ -6,6 +6,7 @@
 ## Info Viz Research
 + [Cleveland and McGill, 1984](./Cleveland_JStor_1984)
 + [Tukey, 1990](./Tukey_Statistical_Science_1990)
++ [References](./References)
 
 ### Researchers
 + [Tamara Munzner](./Tamara_Munzner)
