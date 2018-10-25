@@ -12,13 +12,12 @@
    + [The Truthful Art](./The_Truthful_Art)
    + [The Big Book of Dashboards](./The_Big_Book_of_Dashboards)
 ## Info Viz Research
++ [Tamara Munzner](./Tamara_Munzner)
++ [Jeffrey Heer](./Jeffrey_Heer)
 + [Cleveland and McGill, 1984](./Cleveland_JStor_1984)
 + [Tukey, 1990](./Tukey_Statistical_Science_1990)
 + [References](./References)
 
-### Researchers
-+ [Tamara Munzner](./Tamara_Munzner)
-+ [Jeffrey Heer](./Jeffrey_Heer)
 
 ## Industry Data Viz Practioners
 + [Elijah Meeks: ](./Elijah_Meeks)
