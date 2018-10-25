@@ -8,9 +8,10 @@
    + Pie Charts (Knaflic, Storytelling with data)
    + 3D
 + [Gestalt Laws of Grouping](./Gestalt_Principles)
-### Books
+### References - Books, Blogs, Etc
    + [The Truthful Art](./The_Truthful_Art)
    + [The Big Book of Dashboards](./The_Big_Book_of_Dashboards)
+
 ## Info Viz Research
 + [Tamara Munzner](./Tamara_Munzner)
 + [Jeffrey Heer](./Jeffrey_Heer)
@@ -20,4 +21,4 @@
 
 
 ## Industry Data Viz Practioners
-+ [Elijah Meeks: ](./Elijah_Meeks)
++ [Elijah Meeks](./Elijah_Meeks)
