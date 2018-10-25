@@ -7,6 +7,7 @@
    + Pie Charts
    + 3D
 + [Gestalt Laws of Grouping](./Gestalt_Principles)
++ [Colour](./Colour)
 ### References - Books, Blogs, Etc
    + [The Truthful Art](./The_Truthful_Art)
    + [The Big Book of Dashboards](./The_Big_Book_of_Dashboards)
