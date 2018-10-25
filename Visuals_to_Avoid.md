@@ -5,6 +5,7 @@ if they are different enough, one can determine which is bigger but NOT by how m
 CAN add labels to avoid this, but it isn't necessarily worth the extra space
 
 ### Avoid Donut Charts
+- Knaflic, Storytelling with Data
 
 ### Avoid Area Graphs
 we have a difficult time attributing quantitative data to 2-d space
