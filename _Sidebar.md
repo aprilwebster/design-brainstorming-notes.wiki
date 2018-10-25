@@ -5,7 +5,7 @@
 
 ### Papers
 + [Cleveland and McGill, 1984](./Cleveland_JStor_1984)
-### Conferences
++ [Tukey, 1990](./Tukey_Statistical_Science_1990)
 
 ### Researchers
 + [Tamara Munzner](./Tamara_Munzner)
