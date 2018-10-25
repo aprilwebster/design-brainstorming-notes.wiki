@@ -1,3 +1,11 @@
+## Bar Charts over Pie or Bubble Charts for accurate comparisons
+William Cleveland and Robert McGill were one of the first researchers to provide scientific results to back up what had been mostly common sense arguments and critiques of existing charts. In their landmark 1984 study of graphical perception, Cleveland and McGill ordered graph types according to how accurately people were able to "decode" the data from visual properties (for example, the area of a circle, the angle of lines, or the length of bars). A simplified version of their resulting hierarchy of graphical encodings is as follows, from most accurate to least:
+
+1. position (dot plots, scatter plots)
+2. length (bar and column charts)
+3. angle (pie charts)
+4. area (bubble charts)
+5. color (choropleth maps)
 
 ## Use Scatterplots not Parallel Coordinate Charts
 Matthew Kay and Jeffrey Heer, from the University of Washington Interactive Data Lab, looked at the data behind a study by Lane Harrison et al. in 2014 that ranked the effectiveness of visualization types, and emerged with a refined punch line.
