@@ -7,7 +7,7 @@ When it comes to choosing a plot type that allows the reader to make the most ac
 - source: https://blogs.scientificamerican.com/sa-visual/the-science-of-visualization/
 
 
-### Use Small Multiples: spatial comparisons >> temporal comparisons (eyes beat memory)
+## Use Small Multiples: spatial comparisons >> temporal comparisons (eyes beat memory)
 Tamara Munzer, a professor of computer science at the University of British Columbia, advises designers to help readers make comparisons as easily as possible. This means putting the things to be compared side-by-side (spatially) rather than in sequence (temporally). In her words, "eyes beat memory" since our brain is much better at looking at two items to compare than it is at remembering two items that were shown one after the other, as in an animation or video. She's not the first to advocate spatial comparisons, but it's good advice for any data visualization. What does it mean in practical terms? To show change, don't assume an animation is the answer. Reveal change or difference by presenting each stage right next to each other. Your end result is a grid of charts that Edward Tufte calls "small multiples."
 
 - source: https://www.poynter.org/news/6-lessons-academic-research-tells-us-about-making-data-visualizations
