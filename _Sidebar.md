@@ -10,3 +10,6 @@
 ### Researchers
 + [Tamara Munzner](./Tamara_Munzner)
 + [Jeffrey Heer](./Jeffrey_Heer)
+
+## Industry Influencers
++ [Elijah Meeks: ](./Elijah_Meeks)
