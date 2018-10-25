@@ -1,7 +1,7 @@
 ## Best Practices
 + [Good Visuals](./Good_Visuals)
    + Scatterplot
-   + Small Multiples for comparisons (Munzner, UBC)
+   + Small Multiples
 + [Less Good Visuals](./Visuals_to_Avoid)
    + Parallel Coordinate Charts (Kay & Heer, UW)
    + Pie Charts (Knaflic, Storytelling with data)
