@@ -1,6 +1,6 @@
 ## Best Practices
 + [Visualizations](./Visualizations)
-+ [Gestalt Principles](./Gestalt_Principles)
++ [Gestalt Laws of Grouping](./Gestalt_Principles)
 
 ## Info Viz Research
 
