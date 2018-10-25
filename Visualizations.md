@@ -1,4 +1,4 @@
-## For accurate interpretations, use bar charts over bubble or pie charts.
+## Scatterplot > Barchart > Pie Chart > Doughnut Chart
 William Cleveland's research in their landmark 1984 study in graphical perception, produced an ordered set of graph types that people are better able to "decode".  Position and length are the easiest information cues people are able to interpret, and angle less so.  The takeaway from this is that people are better able to interpret graphs based on position, like dot plots and scatterplots provide more accurate interpretations than a pie chart or a doughnut chart.
 
 List of graphical types from most accurate to least:
