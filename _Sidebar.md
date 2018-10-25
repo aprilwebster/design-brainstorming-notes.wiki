@@ -3,8 +3,8 @@
    + Scatterplot
    + Small Multiples
 + [Less Good Visuals](./Visuals_to_Avoid)
-   + Parallel Coordinate Charts (Kay & Heer, UW)
-   + Pie Charts (Knaflic, Storytelling with data)
+   + Parallel Coordinate Charts
+   + Pie Charts
    + 3D
 + [Gestalt Laws of Grouping](./Gestalt_Principles)
 ### References - Books, Blogs, Etc
