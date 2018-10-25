@@ -3,8 +3,8 @@
 
 ## Info Viz Research
 
-### Journals
-
+### Papers
++ [Cleveland and McGill, 1984](./Cleveland_JStor_1984)
 ### Conferences
 
 ### Researchers
