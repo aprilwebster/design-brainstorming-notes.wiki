@@ -2,10 +2,11 @@
 + [Standard Visuals](./Standard_Visuals)
 + [Good Visuals](./Good_Visuals)
    + Scatterplot
-   + Small Multiples (Munzner, UBC)
+   + Small Multiples for comparisons (Munzner, UBC)
 + [Less Good Visuals](./Visuals_to_Avoid)
    + Parallel Coordinate Charts (Kay & Heer, UW)
-   + 
+   + Pie Charts (Knaflic, Storytelling with data)
+   + 3D
 + [Gestalt Laws of Grouping](./Gestalt_Principles)
 
 ## Info Viz Research
