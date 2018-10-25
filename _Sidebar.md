@@ -11,7 +11,8 @@
 ### References - Books, Blogs, Etc
    + [The Truthful Art](./The_Truthful_Art)
    + [The Big Book of Dashboards](./The_Big_Book_of_Dashboards)
-
+   + [Data + Design](./Data_and_Design)
+   
 ## Info Viz Research
 + [Tamara Munzner](./Tamara_Munzner)
 + [Jeffrey Heer](./Jeffrey_Heer)
