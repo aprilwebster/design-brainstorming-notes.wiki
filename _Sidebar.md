@@ -1,5 +1,6 @@
 ## Best Practices
 + [Standard Visuals](./Standard_Visuals)
++ [What to Use](./Good_Visuals)
 + [Visuals to AVOID](./Visuals_to_Avoid)
 + [Gestalt Laws of Grouping](./Gestalt_Principles)
 
