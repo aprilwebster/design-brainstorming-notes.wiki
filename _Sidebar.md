@@ -3,7 +3,7 @@
    + Scatterplot
    + Small Multiples
 + [Less Good Visuals](./Visuals_to_Avoid)
-   + Parallel Coordinate Charts
+   + Parallel Coordinates
    + Pie Charts
    + 3D
 + [Gestalt Laws of Grouping](./Gestalt_Principles)
