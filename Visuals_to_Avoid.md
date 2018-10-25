@@ -1,3 +1,6 @@
+### Avoid Parallel Coordinate Charts for X
+Kay & Heer, UW
+
 ### Avoid Pie Charts
 difficult to make comparative judgements of the relative sizes of two sectors of a circle
 of the two sectors are similar in size, it's very difficult to determine which is bigger
