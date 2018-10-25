@@ -1,3 +1,6 @@
+## Best Practices
++ [Visualizations](./Visualizations)
+
 ## Info Viz Research
 
 ### Journals
