@@ -13,12 +13,11 @@
    + [Data + Design](./Data_and_Design)
    + [Storytelling With Data](./Storytelling_With_Data)
    
-## Research
+## Researchers + Research Papers
 + [Tamara Munzner](./Tamara_Munzner)
 + [Jeffrey Heer](./Jeffrey_Heer)
 + [Cleveland and McGill, 1984](./Cleveland_JStor_1984)
 + [Tukey, 1990](./Tukey_Statistical_Science_1990)
-+ [References](./References)
 
 ## Industry Practitioners
 + [Elijah Meeks](./Elijah_Meeks)
